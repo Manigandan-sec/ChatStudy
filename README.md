@@ -72,8 +72,8 @@ User authentication mechanisms are essential to ensure secure and authorized acc
 Client-server chat applications are versatile tools that facilitate real-time communication between users over a network. They incorporate various components, including server-side and client-side elements, and must consider factors such as security, scalability, and concurrency. As technology continues to advance, client-server chat applications remain integral for collaborative communication in various domains.
 
 Client-server chat applications are foundational to real-time communication over networks. They incorporate principles of socket programming, communication protocols, and security mechanisms to provide a seamless user experience. Understanding the basics of client-server chat applications is essential for developers involved in networked application development, as they form the backbone of various collaborative communication systems. As technology evolves, chat applications continue to adapt, incorporating new features and technologies to enhance user interaction and connectivity.
-
-### client.py
+## PROGRAM
+## client.py
 ```
 import socket
 from datetime import datetime
@@ -92,7 +92,7 @@ if ack:
 c.close()
 s.close()
 ```
-### server.py
+## server.py
 ```
 import socket
 
@@ -108,11 +108,12 @@ s.close()
 
 ```
 ## OUTPUT
-## client.py
-<img width="827" height="211" alt="{30CB2BD2-F45A-45A0-B446-9AEEDD59F54B}" src="https://github.com/user-attachments/assets/1e88d6d9-f847-42d0-9480-67b977efe269" />
+<img width="1921" height="1082" alt="image" src="https://github.com/user-attachments/assets/d1c9ed93-9e60-42bc-a9ee-117d27f7ef91" />
 
-## server.py
-<img width="1005" height="185" alt="{F136B890-E352-44B4-B2BC-2320B37DDB22}" src="https://github.com/user-attachments/assets/29af113a-898f-44a8-9a2e-c097605d7edd" />
+
+## Result:
+
+Thus the study on Client Server Chat Applications has been performed/>
 
 ## Result:
 
